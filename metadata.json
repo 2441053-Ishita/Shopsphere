@@ -1,0 +1,8 @@
+{
+  "name": "ShopSphere",
+  "description": "A premium, full-stack e-commerce product catalog with dynamic search, filtering, user authentication, responsive design, and an integrated admin panel dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
